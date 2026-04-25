@@ -140,9 +140,9 @@ with col_left:
         if input_mode == "File":
             uploaded_now = st.file_uploader(
                 "Upload a file",
-                type=["pdf", "docx", "txt", "md", "doc"],
+                type=["docx", "txt", "md", "doc"],
                 accept_multiple_files=False,
-                help="Supported: PDF, DOCX, TXT/MD. Note: scanned/image-only PDFs may have no extractable text unless OCR is enabled (optional). Legacy .doc is not supported; upload .docx or PDF.",
+                help="Supported: DOCX, TXT/MD. Legacy .doc is not supported; upload .docx or convert to plain text.",
                 key="uploaded_file",
             )
             # Keep the text box available as a fallback / preview.
